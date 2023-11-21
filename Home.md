@@ -1,5 +1,8 @@
+# Programmablaufplan
 ![Programmablaufplan](https://github.com/EllBeh/Reaktionstester_ATMEGA328/blob/main/Pictures/Ablaufplan.png)
 
+# Schaltplan
 ![Schaltplan ](https://github.com/EllBeh/Reaktionstester_ATMEGA328/blob/main/Pictures/Schaltplan.png)
 
+# Platinenlayout
 ![Platinenlayout](https://github.com/EllBeh/Reaktionstester_ATMEGA328/blob/main/Pictures/TopnBottom_Board.png)
